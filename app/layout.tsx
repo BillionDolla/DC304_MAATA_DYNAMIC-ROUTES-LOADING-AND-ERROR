@@ -16,13 +16,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <nav>
-          <Link href="/">Home</Link>
-          {" | "}
-          <Link href="/about">About</Link>
-          {" | "}
-          <Link href="/projects">Projects</Link>
-        </nav>
+        <header className="site-header">
+          <Link className="site-brand" href="/">
+            BCM <span aria-hidden="true">/</span> Portfolio
+          </Link>
+          <nav className="site-nav" aria-label="Main navigation">
+            <Link href="/">Home</Link>
+            <Link href="/about">About</Link>
+            <Link href="/projects">Projects</Link>
+          </nav>
+        </header>
 
         {children}
       </body>
